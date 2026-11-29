@@ -1,0 +1,50 @@
+[
+  {
+    "path": "Content/PN_interactiveSpruceForest/Textures/MasterTextures/ModelTextures/Bark_N.uasset",
+    "url": "https://github.com/Ishmael366/Unreal-Creek-Landscape/releases/download/project-assets/346f6f46895e-Bark_N.uasset",
+    "sha256": "346f6f46895ebbbf15d3aa82322bb77854f9d0f8c6dbc5f608f8d27a154727ea",
+    "bytes": 190409861
+  },
+  {
+    "path": "Content/Megascans/Surfaces/Rough_Rock_Wall_2x2_M_tinjdj1bw_surface/Albedo_8K_tinjdj1bw.uasset",
+    "url": "https://github.com/Ishmael366/Unreal-Creek-Landscape/releases/download/project-assets/c9a011813fbc-Albedo_8K_tinjdj1bw.uasset",
+    "sha256": "c9a011813fbc930d2b0e40516cf36b7636bdf70930cf632ab8a0bb0ee484d724",
+    "bytes": 119866775
+  },
+  {
+    "path": "Content/Megascans/Surfaces/Rough_Rock_Wall_2x2_M_tinjdj1bw_surface/Normal_8K_tinjdj1bw.uasset",
+    "url": "https://github.com/Ishmael366/Unreal-Creek-Landscape/releases/download/project-assets/7d5f1520a3ae-Normal_8K_tinjdj1bw.uasset",
+    "sha256": "7d5f1520a3aeae84ec9eed8d9cb702e065513f50a9316cecefe517fc30225231",
+    "bytes": 157081442
+  },
+  {
+    "path": "Content/Megascans/Surfaces/Weathered_Wood_Slate_Roof_2x2_M_sjelciga_surface/Albedo_8K_sjelciga.uasset",
+    "url": "https://github.com/Ishmael366/Unreal-Creek-Landscape/releases/download/project-assets/7722f97cfa8a-Albedo_8K_sjelciga.uasset",
+    "sha256": "7722f97cfa8a12d7bf7ce05a94a06322d7848200b5e287e7a9f92443d232c904",
+    "bytes": 115118624
+  },
+  {
+    "path": "Content/Megascans/Surfaces/Weathered_Wood_Slate_Roof_2x2_M_sjelciga_surface/Normal_8K_sjelciga.uasset",
+    "url": "https://github.com/Ishmael366/Unreal-Creek-Landscape/releases/download/project-assets/f43e5065b94a-Normal_8K_sjelciga.uasset",
+    "sha256": "f43e5065b94addc829e1deabbe043c29bf8d0a7062416a4bbf5e25c66a995668",
+    "bytes": 171979185
+  },
+  {
+    "path": "Content/Megascans/Surfaces/Grass_Dried_2x2_M_sfjobjpa_surface/Albedo_8K_sfjobjpa.uasset",
+    "url": "https://github.com/Ishmael366/Unreal-Creek-Landscape/releases/download/project-assets/0a0ad2fa1d75-Albedo_8K_sfjobjpa.uasset",
+    "sha256": "0a0ad2fa1d7513f21914bb56d19a239b578633cba485e07d04e70f8bc99a32a5",
+    "bytes": 137218955
+  },
+  {
+    "path": "Content/Megascans/Surfaces/Grass_Dried_2x2_M_sfjobjpa_surface/Displacement_8K_sfjobjpa.uasset",
+    "url": "https://github.com/Ishmael366/Unreal-Creek-Landscape/releases/download/project-assets/d28eb83e6797-Displacement_8K_sfjobjpa.uasset",
+    "sha256": "d28eb83e6797e5b07848e51575ad2c7c2b6c89ba8c5562845a23a482f75c2a32",
+    "bytes": 104449526
+  },
+  {
+    "path": "Content/Megascans/Surfaces/Grass_Dried_2x2_M_sfjobjpa_surface/Normal_8K_sfjobjpa.uasset",
+    "url": "https://github.com/Ishmael366/Unreal-Creek-Landscape/releases/download/project-assets/e2cffb53a1d9-Normal_8K_sfjobjpa.uasset",
+    "sha256": "e2cffb53a1d9896fda95eaf23ce4cbcef36c8daa8806be6409e45ac9c6e73933",
+    "bytes": 166899880
+  }
+]

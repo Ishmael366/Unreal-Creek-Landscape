@@ -2,13 +2,12 @@
 
 A natural environment with a creek landscape, foliage, terrain, and outdoor lighting.
 
-## Download and open locally
+## Build and run
 
-1. Choose **Code → Download ZIP**, then extract the archive, or clone this repository.
-2. Install Unreal Engine **4.26**.
-3. Open **`CreekLandscape.uproject`**. Open **`Content/Maps/Creek.umap`** within that project and use Play to test the included scene.
-4. Use the editor’s Platforms/Package Project action to build for the target platform. For C++ modules, install the platform compiler and generate project files first.
+Run `python3 restore_assets.py` to retrieve the original large build assets from this repository’s release.
 
-## Verification scope
+Open `CreekLandscape.uproject` in the Unreal Engine version specified by that project. Build/package through Unreal Editor or its Automation Tool.
 
-The repository was checked for its editor descriptor/settings and saved scenes. A successful clean editor import, compilation, Play test, and packaged build have not been verified. Original documentation and required license/copyright notices are retained with the source.
+## Project files
+
+The actual source files, configuration, and included assets are stored in this repository. Original documentation is retained under `docs/Source-README.md` when supplied. Original license and copyright notices remain with the source.
